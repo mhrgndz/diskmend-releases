@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>diskmend</id>
+    <version>1.0.30</version>
+    <title>DiskMend</title>
+    <authors>DiskMend</authors>
+    <owners>diskmend</owners>
+    <projectUrl>https://diskmend.com</projectUrl>
+    <packageSourceUrl>https://github.com/mhrgndz/diskmend-releases/tree/main/chocolatey/diskmend</packageSourceUrl>
+    <iconUrl>https://diskmend.com/icon-512.png</iconUrl>
+    <licenseUrl>https://diskmend.com/en/terms</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://diskmend.com/en/blog</docsUrl>
+    <mailingListUrl>https://diskmend.com/en/support</mailingListUrl>
+    <tags>diskmend data-recovery file-recovery undelete usb sd-card disk-image freemium</tags>
+    <summary>Recover deleted, formatted or lost files from USB drives, memory cards, disks, CDs/DVDs and disk images.</summary>
+    <description><![CDATA[DiskMend is a data recovery app for Windows. It scans USB flash drives, memory cards, internal and external disks, CDs/DVDs and disk image files for deleted, formatted or lost files and saves what it finds to another drive.
+
+* The drive being recovered is only read, never written to.
+* A built-in unplug-and-replug check and a pre-scan health check run before the scan; the scan tries several recovery methods and shows a plain-language log of what it did.
+* Scanning and previewing the found files is free. Saving the recovered files needs a license (one-time payment: lifetime or 1 year, no subscription), bought on https://diskmend.com.
+* Available in 18 languages. Recovery cannot be guaranteed; the result depends on how much of the data was overwritten.
+
+The installer is standalone and signed; it installs per user (no administrator rights needed) and does not add drivers, services or startup items.
+
+The app sends anonymous usage counters and scan diagnostics (no file names or contents); see https://diskmend.com/en/privacy. They can be switched off in the app (Help and support) or with the environment variable DISKMEND_TELEMETRY=0.]]></description>
+    <releaseNotes>https://github.com/mhrgndz/diskmend-releases/releases/tag/v1.0.30</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
